@@ -1,0 +1,50 @@
+# Amazon Sales Analysis Dashboard
+
+## Project Overview
+
+This project analyzes Amazon sales data and presents insights through an interactive Power BI dashboard.
+
+## Dataset
+
+- Records: XX+
+- Source: Amazon Sales Data
+- Format: Excel (.xlsx)
+
+## Tools Used
+
+- Power BI
+- Excel
+- Power Query
+- DAX
+
+## Key Insights
+
+- Total Sales Performance
+- Category-wise Analysis
+- Top Performing Products
+- Monthly Sales Trends
+- Customer Purchase Patterns
+
+## Files Included
+
+Dataset/
+AMAZON_DATASET_CLEANED.xlsx
+
+Dashboard/
+Dashboard.pbix
+
+Images/
+dashboard.png
+
+
+## Dashboard Preview
+
+![Dashboard](Images/dashboard.png)
+
+## Skills Demonstrated
+
+- Data Cleaning
+- Data Transformation
+- DAX Measures
+- Data Visualization
+- Business Intelligence
